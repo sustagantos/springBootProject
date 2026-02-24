@@ -1,19 +1,29 @@
 package com.example;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
 import java.util.Objects;
 
+@Entity //shows it is an entity to use db
 public class SoftwareEngineer {
-    private int id;
+
+    @Id //pk
+    private Integer id;
     private String name;
     private String techStack;
 
-    public SoftwareEngineer(int id, String name, String techStack) {
+    public SoftwareEngineer(Integer id, String name, String techStack) {
         this.id = id;
         this.name = name;
         this.techStack = techStack;
     }
 
-    public int getId() {
+    public SoftwareEngineer() {
+
+    }
+
+    public Integer getId() {
         return id;
     }
 
